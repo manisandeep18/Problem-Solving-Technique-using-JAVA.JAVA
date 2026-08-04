@@ -1,1 +1,1 @@
-# Problem-Solving-Technique-using-JAVA.JAVA
+# vtu27942-problem-solving-and-testing-using-JAVA-
